@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club</title>
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+    <nav class="sidenav">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <div class="main-content">
+        <header class="banner">
+            <img src="bannerB.jpg" alt="Fitness Banner">
+            <div class="overlay">
+                <h1>KampusFit Club</h1>
+                <p>Train Hard • Stay Healthy • Build Confidence</p>
+            </div>
+        </header>
+        <section id="about">
+            <h2>About Us</h2>
+            <p>
+                KampusFit Club encourages students to maintain an active
+                lifestyle through fitness activities, gym workouts,
+                sports training, and healthy living programmes.
+            </p>
+        </section>
+
+        <section id="coach">
+            <h2>Meet Our Coach</h2>
+
+            <div class="card">
+                <img src="coach.jpg" alt="Coach">
+
+                <h3>Sarah Lim</h3>
+                <p class="title">Certified Fitness Coach</p>
+
+                <p>
+                    10 years of experience helping students improve
+                    strength, endurance and overall fitness.
+                </p>
+
+                <div class="social">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+
+                <button>Contact</button>
+            </div>
+        </section>
+        <section id="join">
+            <h2>Become A Member</h2>
+
+            <div class="progress-container">
+                <div id="progressBar" class="progress-bar"></div>
+            </div>
+
+            <p id="progressText">0%</p>
+            <p id="readyMessage"></p>
+
+            <div class="form-section">
+
+                <div class="form-overlay">
+
+                    <form id="membershipForm">
+                        <label>Name</label>
+                        <input type="text" id="name" required>
+                        <label>Email</label>
+                        <input type="email" id="email" required>
+                        <label>Phone Number</label>
+                        <input type="tel" id="phone" required>
+                        <label>Preferred Activity</label>
+                        <select id="activity" required>
+                            <option value="">Select Activity</option>
+                            <option>Gym Workout</option>
+                            <option>Yoga</option>
+                            <option>Running</option>
+                            <option>Badminton</option>
+                        </select>
+                        <button type="submit">Join Club</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>
