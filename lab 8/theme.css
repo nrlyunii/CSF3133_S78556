@@ -1,0 +1,72 @@
+/* Theme Variables */
+:root{
+    --bs-primary:#FF5722;
+    --bs-body-font-family:'Roboto',sans-serif;
+}
+
+/* General Page */
+body{
+    font-family:'Roboto',sans-serif;
+
+}
+
+/* Header */
+.hero-section{
+    background:url("tch") center/cover no-repeat;
+    color:white;
+    text-shadow:1px 1px 3px black;
+}
+
+/* Headings */
+h1,h2,h3,h4,h5{
+    font-family:'Poppins',sans-serif;
+ color:white;
+}
+
+/* Paragraphs */
+p{
+    line-height:1.6;
+}
+
+/* Brand */
+.navbar-brand{
+    font-size:1.4rem;
+    text-align:center;
+}
+
+/* Active Navigation */
+.nav-link.active{
+    color:white !important;
+    font-weight:bold;
+}
+
+/* Cards */
+.card{
+    margin-bottom:20px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 6px 14px rgba(0,0,0,.15);
+}
+
+/* Buttons */
+.btn-primary{
+    background:#FF5722;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#e64a19;
+}
+
+/* Footer */
+footer{
+    background:#212529;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
